@@ -1,48 +1,46 @@
 ---
 title: "Mid-course Reflection (SR #2)"
-author: "Your name"
+author: "Joaquin Sandoval"
 date: 2026-02-06
 ---
 
-::: {.callout-note}
+::: callout-note
 *For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR2-midcourse.html>*
 :::
 
 ## Reflect on your progress
 
-  - [ ] **1. How have you progressed towards your learning goals for this course?**
-    
-    Your answer here
-    
-  - [ ] **2. What skills are you proud of developing?**
-    
-    Your answer here
-    
-  - [ ] **3. If you've needed help, how have you sought it out? If you haven't sought out help, why not?** 
-        
-    Your answer here
-    
-  - [ ] **4. Looking forward, how have your learning goals changed? Have they stayed the same?** 
-        
-    Your answer here
-    
-  - [ ] **5. What topics have excited you the most (so far)? Have you spent time or efforts outside of class and / or the assignments diving deeper into any of these topics? If yes, what did you learn?** 
-        
-    Your answer here
+-   [ ] **1. How have you progressed towards your learning goals for this course?**
+
+          I feel that I have gotten practice at preparing data and identifying suitable visualizations for different data. I have been exposed to so many different techniques           of displaying data and have learned that the most effective visuals display their intended message in the most easy to digest way for the audience. The less work the           observer has to do to understand a trend, the better. 
+
+-   [ ] **2. What skills are you proud of developing?**
+
+          In addition to the technical skills we've been developing over the past 5 weeks, I'm proud of gaining critique skills. Especially after this week's lab, I can look            at a visual and pick it apart; analyze what aspects of it were done well and others that I may have done differently. I've learned that each element of a visual               requires intention. 
+
+-   [ ] **3. If you've needed help, how have you sought it out? If you haven't sought out help, why not?**
+
+          I seek help on stackoverflow or with Claude if there is a code that I don't understand or some functions/arguments that I need to be adding/changing. Overall, I have           not hit any major hurdles. 
+
+-   [ ] **4. Looking forward, how have your learning goals changed? Have they stayed the same?**
+
+          My learning goals have mostly stayed the same. Through this class I've started accomplishing them. I still would like to practice generating dynamic visuals as                practice for one of the deliverables for my capstone group. 
+
+-   [ ] **5. What topics have excited you the most (so far)? Have you spent time or efforts outside of class and / or the assignments diving deeper into any of these topics? If yes, what did you learn?**
+
+          I've enjoyed learning about displaying amounts/rankings. This is such a common type of visual to make; abundance/ranks are huge in ecology. Stacked bar charts,                dumbbell plots and heat maps were fun to learn about. I have not spent time outside of class/assignments to dive deeper into these topics because you did such a               great job covering them in class! 
 
 ## (Optional) Share any feedback you might have about the class
-    
-  - [ ] **1. How would you change the structure of this course, if at all? If you wouldn't, what in particular about the structure has been working well for you?** 
-        
-    Your answer here
-    
-  - [ ] **2. Is there anything about this course that you are really enjoying? Anything that isn't working for you?** 
-        
-    Your answer here
-    
-  - [ ] **3. What else would you like me to know about your experience in the course thus far?** 
-        
-    Your answer here
 
+-   [ ] **1. How would you change the structure of this course, if at all? If you wouldn't, what in particular about the structure has been working well for you?**
 
-    
+          I do not think I would change the structure. I think the paired lecture/coding sessions are perfect, it's a good balance between passive and active learning. Lab              enforces concepts we covered in class. 
+
+-   [ ] **2. Is there anything about this course that you are really enjoying? Anything that isn't working for you?**
+
+          Enjoying: Instructor/TA duo and structure of the course 
+          Not working for me: NA
+   
+-   [ ] **3. What else would you like me to know about your experience in the course thus far?**
+
+          I enjoy your energy! I imagine it's not easy to keep a 2.5 hour class engaging so kudos to you for doing so! 
